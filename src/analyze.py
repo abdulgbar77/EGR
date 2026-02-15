@@ -128,7 +128,7 @@ if __name__ == "__main__":
 
                     unknown_plan_cnt += 1
 
-            print(f"===== WoT main results =====")
+            print(f"===== EGR main results =====")
             print(plan_assert_acc / data_len)
             print(f"Avg Steps: {steps_sum / data_len}")
             print(f"Unknown plan method: {unknown_plan_cnt}")
