@@ -1,0 +1,15 @@
+openai == 0.28
+tabulate
+Scikit-Learn
+pandas
+backoff
+jsonlines
+sympy
+wandb
+func_timeout
+numpy
+
+# MEU (Multi-Error Utilization) dependencies
+sentence-transformers
+hdbscan
+tqdm
