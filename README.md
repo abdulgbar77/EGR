@@ -40,7 +40,7 @@ where  [dataset_name] in ['gsm', 'gsmhard', 'algebra', 'addsub', 'singleop', 'sv
 (2) Run the following code to start using the EGR framework for reasoning.
 
 ```python
-bash src/run_reasoning.sh
+bash scripts/run_reasoning.sh
 ```
 
 ## 💻 Stage 2: Verification of EGR reasoning results.
